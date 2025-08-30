@@ -1,0 +1,127 @@
+:root {
+  --blue: #1877f2;
+  --dark-blue: #1360c4;
+  --gray: #6e6d6d;
+  --green: #42b72a;
+  --dark-green: #369423;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+}
+label {
+  color: var(--blue);
+  font-weight: bolder;
+}
+button {
+  font-weight: bolder;
+  padding: 0.4rem;
+  color: white;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  background-color: var(--blue);
+}
+main {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 2rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  box-shadow: 0 2px 20px 2px rgb(150 150 150);
+  .form-struct {
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.desc {
+  background-color: var(--blue);
+  width: 100%;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  h1 {
+    font-size : 1.3rem
+  }
+}
+form label {
+  display: block;
+}
+form .container {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+  div {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    justify-content: center;
+    input {
+      margin: 0 1rem 0 0;
+      width: 90%;
+      padding: 0.3rem;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+      border: 1px solid #d2d2d2;
+      border-radius: 0.4rem;
+      outline: none;
+      color: var(--blue);
+    }
+    input::placeholder {
+      font-size: smaller;
+      font-weight: bolder;
+    }
+    input:focus {
+      outline : 0.15rem solid var(--blue)
+    }
+  }
+  .gender .male , .gender .female {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    input {
+      width: 10%;
+    }
+    .special-label {
+      color: var(--gray);
+    }
+  }  
+}
+form .btns {
+  align-self: flex-start;
+  margin-top: 1rem;
+}
+@media screen and (max-width : 768px)
+{
+  form .container{
+    flex-direction: column;
+    margin-bottom: 1rem;
+    div {
+      margin-bottom: 1rem;
+      width: 100%;
+    }
+    input {
+      width: 100%;
+    }
+  }
+  form {
+    width: 95%;
+  }
+}
+.defaultLabel {
+  color: var(--blue);
+}
+.redLabel {
+  color: red;
+}

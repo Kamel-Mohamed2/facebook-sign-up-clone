@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook-SignUp</title>
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/create-acc.css">
+</head>
+<body>
+    <main>
+        <form action="" id="regitserationForm">
+            <div class="desc"><h1>Create Account</h1></div>
+        <div class="form-struct">
+            <div class="container">
+                <div>
+                    <label for="" id="userFirstNameLabel">First Name :</label>
+                    <input type="text" placeholder="Enter Your First Name" id="userFirstNameInput" class="">
+                </div>
+                <div>
+                    <label for="" id="userLastNameLabel">Last Name :</label>
+                    <input type="text" placeholder="Enter Your Last Name" id="userLastNameInput">
+                </div>
+            </div>
+            <div class="container">
+                <div>
+                    <label for="" id="userEmailLabel">Email :</label>
+                    <input type="email" placeholder="Enter Your Email Address" id="userEmailInput">
+                </div>
+                <div>
+                    <label for="" id="userPhoneLabel">Phone Number :</label>
+                    <input type="text" placeholder="Enter Your Phone Number" id="userPhoneInput">
+                </div>
+            </div>    
+            <div class="container">
+                <div>
+                    <label for="" id="userPasswordLabel">Password :</label>
+                    <input type="password" placeholder="Enter Your Password" id="userPasswordInput">
+                </div>
+                <div>
+                    <label for="" id="confirmPassLabel">Confirm Password :</label>
+                    <input type="password" placeholder="Confirm Your Password" id="confirmPassInput">
+                </div>
+            </div>
+            <div class="container">
+                <div class="gender">
+                    <label for="" id="genderLabel">Gender :</label>
+                    <div class="male">
+                        <input type="radio" name="gender" id="maleGender">
+                        <label for="" class="special-label">Male</label>
+                    </div>
+                    <div class="female">
+                        <input type="radio" name="gender" id="femaleGender">
+                        <label for="" class="special-label">Female</label>
+                    </div>
+                </div>
+                <div class="birthday">
+                    <label for="" id="birthdayLabel">Birthday</label>
+                    <input type="date" id="userBirthdayInput" class="birth">
+                </div>
+            </div> 
+        <div class="btns">
+            <button type="reset">Reset</button>
+            <button type="submit" id="submitBtn">Register</button>
+        </div>
+        </div>
+        </form>
+    </main>
+    <script src="/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

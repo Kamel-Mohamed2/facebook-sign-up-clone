@@ -1,0 +1,126 @@
+:root {
+  --blue: #1877f2;
+  --dark-blue: #1360c4;
+  --gray: #6e6d6d;
+  --green: #42b72a;
+  --dark-green: #369423;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+}
+span {
+  color: var(--blue);
+}
+p {
+  color: var(--gray);
+}
+h1 {
+  font-size: 3rem;
+}
+h2 {
+  color: var(--gray);
+  font-size: 1.5rem;
+  font-weight: lighter;
+}
+a {
+  text-decoration: none;
+  color: var(--blue);
+}
+button {
+  font-weight: bolder;
+  padding: 0.4rem;
+  color: white;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+main {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  .left {
+    width: 35%;
+    h1 {
+      margin-bottom: 0.7rem;
+    }
+  }
+  padding-top: 4rem;
+  margin: 0 1rem;
+}
+.show {
+  display: inline-block;
+}
+
+.holder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 20px 2px rgb(150 150 150);
+  padding: 1rem;
+  .forget-pas {
+    font-size: smaller;
+  }
+  margin-bottom: 1rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1.5rem;
+  input {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    color: var(--blue);
+    font-weight: bolder;
+    border: 1px solid #d2d2d2;
+    outline: none;
+    border-radius: 0.3rem;
+  }
+  input::placeholder {
+    font-weight: lighter;
+  }
+  button {
+    padding: 0.4rem;
+    background-color: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 0.3rem;
+  }
+  button:hover {
+    background-color: var(--dark-blue);
+  }
+  .show {
+    font-weight: bolder;
+    font-size: 0.7rem;
+    margin-left: 0.3rem;
+  }
+  .show-pas {
+    display: flex;
+    align-items: center;
+  }
+}
+.create-acc-btn {
+  padding: 0.7rem;
+  background-color: var(--green);
+  color: white;
+  border: none;
+  border-radius: 0.3rem;
+  margin-top: 2rem;
+}
+.create-acc-btn:hover {
+  background-color: var(--dark-green);
+}
+
+@media screen and (max-width: 992px) {
+  main {
+    flex-direction: column;
+    .left {
+      width: 100%;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+  }
+}
